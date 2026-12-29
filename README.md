@@ -25,7 +25,7 @@ Both repositories are private. I'm happy to walk through the code in an intervie
 
 | Project | Description | Stack |
 |---|---|---|
-| [Lingolandias Academy](https://lingolandias.com) | Learning platform with 100+ users, built solo. Live classes on LiveKit, a built-in LMS, real-time chat, scheduling and a desktop app. | React, NestJS, PostgreSQL, Socket.IO, LiveKit, Electron, Docker, Nginx |
+| [Lingolandias Academy](https://lingolandias.com) | Learning platform with 100+ users, built solo. Live classes on self-hosted Jitsi Meet, a built-in LMS, real-time chat, scheduling and a desktop app. | React, NestJS, PostgreSQL, Socket.IO, Jitsi Meet, Electron, Docker, Nginx |
 | [Grillr](https://grillr-seven.vercel.app) · [front](https://github.com/koatth60/grillr) · [API](https://github.com/koatth60/grillr-back) | AI mock interviews: Claude writes questions tailored to the job and scores each answer. Stripe billing. | Next.js, TypeScript, NestJS, Prisma, PostgreSQL, Claude API, Stripe |
 | [Lingolandias Website](https://lingolandias.net) · [code](https://github.com/koatth60/lingolandias) | Marketing site in 3 languages with a language-level quiz | React, Tailwind, i18next, Express |
 | [Zaqi Solutions](https://zaqisolutions.com) | The software studio I founded: Onix, voice agents, websites and custom software for businesses in Colombia. | Python, React, Docker |
